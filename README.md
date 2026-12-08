@@ -87,10 +87,13 @@
 
 ### 📊 Skill Level
 
+```markdown
+### 📊 Skill Level
+
 ```text
-Java                 ████████████████████  90%
-JavaScript / React   ███████████████████░  85%
-Next.js              █████████████████░░░  80%
-Node.js / Express    ████████████████░░░░  78%
-System Design        ███████████████░░░░░  75%
-DSA                  █████████████████░░░  82%
+TypeScript / JavaScript    ███████████████████░  85%
+DSA                        █████████████████░░░  82%
+Node.js / NestJS / Express ████████████████░░░░  78%
+Java                       ██████████████░░░░░░  70%
+MySQL / MongoDB            █████████████░░░░░░░  65%
+System Design              ████████████░░░░░░░░  60%
