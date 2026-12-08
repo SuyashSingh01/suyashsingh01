@@ -88,12 +88,11 @@
 ### 📊 Skill Level
 
 ```markdown
-### 📊 Skill Level
 
-```text
-TypeScript / JavaScript    ███████████████████░  85%
-DSA                        █████████████████░░░  82%
-Node.js / NestJS / Express ████████████████░░░░  78%
-Java                       ██████████████░░░░░░  70%
-MySQL / MongoDB            █████████████░░░░░░░  65%
-System Design              ████████████░░░░░░░░  60%
+C++                         ███████████████████░  85%
+TypeScript / JavaScript     ███████████████████░  85%
+DSA                         █████████████████░░░  82%
+Node.js / NestJS / Express  ████████████████░░░░  78%
+Java                        ██████████████░░░░░░  70%
+MySQL / MongoDB             █████████████░░░░░░░  65%
+System Design               ████████████░░░░░░░░  60%
