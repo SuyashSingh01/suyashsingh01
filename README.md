@@ -1,4 +1,4 @@
-[![Matrix SVG](https://raw.githubusercontent.com/rodrigograca31/rodrigograca31/master/matrix.svg)]
+![Matrix SVG](https://raw.githubusercontent.com/rodrigograca31/rodrigograca31/master/matrix.svg)
 
 <h1 align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Suyash+Singh+%F0%9F%91%8B;Software+Engineer;Java+%26+Full+Stack+Developer;Building+Scalable+Systems" alt="Typing SVG" />
@@ -20,7 +20,7 @@
 
 - 🔭 **Software Engineer** specializing in Full Stack Development
 - ☕ Strong experience with **Java** + modern **MERN** stack
-- 🌱 Currently working with **Next.js**, backend architecture & system design
+- 🌱 Currently working with **Nodejs**, backend architecture & system design
 - 💬 Ask me about **DSA**, **Java**, **React**, **Next.js** or **Backend Systems**
 - 📫 Email: **singhsuyash045@gmail.com**
 - 📍 India
@@ -31,7 +31,7 @@
 
 | Building | Learning |
 |---------|----------|
-| Scalable full-stack apps with **Next.js + Node.js** | Advanced **System Design** |
+| Scalable full-stack apps with **Spring boot** | Advanced **System Design** |
 | Backend services using **Java** | Microservices & Clean Architecture |
 | High-performance web applications | Cloud-native development |
 
