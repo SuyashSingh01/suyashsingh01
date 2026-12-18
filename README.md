@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <b>Software Engineer • Java • MERN Stack • System Design</b><br>
+  <b>Software Engineer • Java/C++ • MERN Stack • System Design</b><br>
   Passionate about building clean, scalable and high-performance applications.
 </p>
 
@@ -19,9 +19,9 @@
 ### 👨‍💻 About Me
 
 - 🔭 **Software Engineer** specializing in Full Stack Development
-- ☕ Strong experience with **Java** + modern **MERN** stack
+- ☕ Strong experience with **Java / C++** + modern **MERN** stack
 - 🌱 Currently working with **Nodejs**, backend architecture & system design
-- 💬 Ask me about **DSA**, **Java**, **React**, **Next.js** or **Backend Systems**
+- 💬 Ask me about **DSA**, **C++**, **Java**, **React**, **Next.js**, **NestJs** or **Backend Systems**
 - 📫 Email: **singhsuyash045@gmail.com**
 - 📍 India
 
