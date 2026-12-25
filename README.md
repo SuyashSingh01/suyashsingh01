@@ -36,11 +36,13 @@
 | High-performance web applications | Cloud-native development |
 
 ---
-### 📉 GitHub Activity Graph
+<h3>📉 GitHub Activity Graph</h3>
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=SuyashSingh01&bg_color=0D1117&color=A855F7&line=A855F7&point=FFFFFF&area=true&hide_border=true)
-
----
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SuyashSingh01&theme=vue-dark&show_icons=true&hide_border=true&layout=compact" height="180" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SuyashSingh01&theme=vue-dark&hide_border=true" height="180" />
+  <!-- <img src="https://github-readme-stats.vercel.app/api?username=SuyashSingh01&theme=vue-dark&show_icons=true&hide_border=true&count_private=true" height="180" /> -->
+</p>
 
 ### 🐍 Contribution Snake
 
